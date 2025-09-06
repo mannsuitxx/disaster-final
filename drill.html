@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeLearn India | Drill</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-500 to-orange-500 flex items-center justify-center">
+            <span class="font-black text-white">SI</span>
+          </div>
+          <div>
+            <div class="text-lg font-bold leading-tight">SafeLearn India</div>
+            <div class="text-xs text-gray-500 -mt-1">Disaster Preparedness Education</div>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-1">
+          <a data-nav="home" href="index.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Home</a>
+          <a data-nav="dashboard" href="dashboard.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Dashboard</a>
+          <a data-nav="modules" href="modules.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Learning Modules</a>
+          <a data-nav="drills" href="drills.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Virtual Drills</a>
+          <a data-nav="contacts" href="contacts.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Emergency Contacts</a>
+          <a data-nav="admin" href="admin.html" class="navlink px-3 py-2 rounded-lg hover:bg-gray-100">Admin</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  
+<section class="max-w-3xl mx-auto px-4 py-10">
+  <a href="drills.html" class="text-sm hover:underline">← Back to drills</a>
+  <h1 class="text-3xl font-bold mt-2">Drill: Earthquake Drill</h1>
+  <p class="text-gray-600 mt-2">Follow on-screen prompts.</p>
+  <div class="mt-6 rounded-xl border bg-white p-6 space-y-3">
+    <ol class="list-decimal pl-5 space-y-2">
+      <li>Drop to your hands and knees.</li>
+      <li>Cover your head and neck under sturdy furniture.</li>
+      <li>Hold on until shaking stops.</li>
+    </ol>
+    <button class="mt-4 px-4 py-2 rounded-lg bg-gray-900 text-white" onclick="alert('Demo: Drill started')">Start Drill</button>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="mt-16 border-t">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3">
+      <div>
+        <div class="font-semibold">About</div>
+        <p class="text-sm text-gray-600 mt-2">SafeLearn India helps students and teachers build life-saving disaster preparedness skills through modules, drills, and games.</p>
+      </div>
+      <div>
+        <div class="font-semibold">Quick Links</div>
+        <ul class="text-sm text-gray-600 mt-2 space-y-1">
+          <li><a class="hover:underline" href="modules.html">Learning Modules</a></li>
+          <li><a class="hover:underline" href="drills.html">Virtual Drills</a></li>
+          <li><a class="hover:underline" href="games.html">Games</a></li>
+          <li><a class="hover:underline" href="contacts.html">Emergency Contacts</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">Contact</div>
+        <p class="text-sm text-gray-600 mt-2">Email: hello@safelearn.in</p>
+      </div>
+    </div>
+    <div class="py-6 text-center text-xs text-gray-500">© SafeLearn India — All rights reserved.</div>
+  </footer>
+</body>
+</html>
